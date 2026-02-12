@@ -1,0 +1,3 @@
+packages:
+  - 'plugin' # Core 核心
+  - 'playground' # Test the plugin 用于测试插件
