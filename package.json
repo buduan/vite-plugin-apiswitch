@@ -2,12 +2,14 @@
   "name": "vite-plugin-apiswitch",
   "version": "1.0.0",
   "description": "Switching the .env in development mode.",
-  "main": "main.js",
+  "type": "module",
   "scripts": {
+    "dev": "pnpm --filter playground dev",
+    "build": "pnpm --filter plugin build",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
+  "keywords": ["vite", "development", "plugin", "env", "switch", "api", "tool"],
   "author": "",
-  "license": "ISC",
+  "license": "MIT",
   "packageManager": "pnpm@10.20.0"
 }
